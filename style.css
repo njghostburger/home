@@ -1,0 +1,563 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --yellow: #ffcb11;
+  --orange: #ff4d00;
+  --dark: #111;
+  --cream: #F9EDE0;
+  --white: #fff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  color: #1a1a1a;
+}
+
+/* =====================
+   NAVIGATION
+   ===================== */
+
+.nav {
+  background: var(--yellow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 48px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #000;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: color 0.2s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: var(--orange);
+}
+
+.nav-social {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.nav-social a {
+  display: flex;
+  align-items: center;
+  transition: opacity 0.2s;
+}
+
+.nav-social a:hover {
+  opacity: 0.7;
+}
+
+/* =====================
+   HERO
+   ===================== */
+
+.hero {
+  position: relative;
+  min-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 60px 20px;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('images/food-truck-final-high-quality_edited.webp') center / cover no-repeat;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.hero-logo {
+  max-width: 800px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.hero-tagline {
+  color: var(--white);
+  font-size: 2.4rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+
+/* =====================
+   WHO ARE WE
+   ===================== */
+
+.who-are-we {
+  background: var(--yellow);
+  padding: 70px 48px;
+}
+
+.who-photo-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 52px;
+}
+
+.who-photo {
+  max-width: 800px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.who-content {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 48px;
+  max-width: 800px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.who-heading {
+  font-size: clamp(3.3rem, 8.5vw, 6.3rem);
+  font-weight: 900;
+  line-height: 0.9;
+  color: #000;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.who-services {
+  list-style: none;
+  font-weight: 800;
+  font-size: 0.95rem;
+  color: var(--orange);
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.who-right p {
+  font-size: 0.95rem;
+  line-height: 2.00;
+  color: #1a1a1a;
+}
+
+.who-right p + p {
+  margin-top: 20px;
+}
+
+/* =====================
+   EATS PROMO
+   ===================== */
+
+.eats-promo {
+  background: url('images/foodtruck-tiled-background.webp') top left repeat;
+  background-size: 1400px;
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 440px;
+}
+
+.eats-card {
+  background: var(--white);
+  padding: 64px 88px;
+  text-align: center;
+  box-shadow: 0 4px 40px rgba(0, 0, 0, 0.08);
+}
+
+.eats-card-title {
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  font-weight: 900;
+  color: var(--orange);
+  line-height: 1;
+  margin-bottom: 36px;
+}
+
+.btn-menu {
+  display: inline-block;
+  background: #000;
+  color: var(--white);
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 14px 36px;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  transition: background 0.2s;
+}
+
+.btn-menu:hover {
+  background: var(--orange);
+}
+
+/* =====================
+   CONTACT SECTION
+   ===================== */
+
+.contact-section {
+  position: relative;
+  padding: 80px 48px;
+  overflow: hidden;
+}
+
+.contact-bg {
+  position: absolute;
+  inset: 0;
+  background: url('images/food-truck-final-high-quality_edited_edited.webp') center / cover no-repeat;
+  z-index: 0;
+}
+
+.contact-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.contact-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: var(--orange);
+  margin-bottom: 44px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.contact-info {
+  color: var(--orange);
+  font-size: 0.95rem;
+  line-height: 1.9;
+  font-weight: 600;
+}
+
+.contact-info strong {
+  font-weight: 700;
+}
+
+.contact-info a {
+  color: var(--orange);
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.contact-info p + p {
+  margin-top: 14px;
+}
+
+.contact-form-label {
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid rgba(255, 255, 255, 0.4);
+  color: var(--white);
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  padding: 10px 4px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.form-input:focus {
+  border-bottom-color: var(--orange);
+}
+
+.form-bottom {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.form-bottom .form-input {
+  flex: 1;
+}
+
+.btn-submit {
+  background: var(--orange);
+  color: var(--white);
+  border: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.4rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: background 0.2s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn-submit:hover {
+  background: var(--yellow);
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+
+.footer {
+  background: var(--yellow);
+  padding: 20px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-social a {
+  display: flex;
+  color: #000;
+  transition: opacity 0.2s;
+}
+
+.footer-social a:hover {
+  opacity: 0.6;
+}
+
+/* =====================
+   MENU PAGE
+   ===================== */
+
+.menu-hero-title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  color: var(--orange);
+  text-align: center;
+  padding: 64px 20px 40px;
+}
+
+.menu-body {
+  background: url('images/foodtruck-tiled-background.webp') top center repeat;
+  background-size: 1400px;
+  padding: 0 20px 80px;
+}
+
+.menu-card {
+  background: var(--white);
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 52px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.07);
+}
+
+.menu-card + .menu-card {
+  margin-top: 48px;
+}
+
+.menu-section-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--orange);
+  margin-bottom: 8px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.menu-section-sublabel {
+  font-size: 0.85rem;
+  color: #555;
+  margin-bottom: 28px;
+}
+
+.menu-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 52px;
+}
+
+.menu-category {
+  margin-bottom: 36px;
+}
+
+.menu-cat-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--orange);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.menu-cat-sub {
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.menu-divider {
+  border: none;
+  border-top: 1.5px solid #e8ddd4;
+  margin-bottom: 4px;
+}
+
+.menu-item {
+  padding: 11px 0;
+  border-bottom: 1px solid #ede6df;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--orange);
+  margin-bottom: 3px;
+}
+
+.menu-item-desc {
+  font-size: 0.8rem;
+  color: #555;
+  line-height: 1.55;
+}
+
+/* =====================
+   RESPONSIVE
+   ===================== */
+
+@media (max-width: 768px) {
+  .hero-tagline {
+    font-size: 4.5vw;
+    white-space: nowrap;
+  }
+
+  .nav {
+    padding: 12px 20px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 0.78rem;
+  }
+
+  .who-are-we {
+    padding: 50px 24px;
+  }
+
+  .who-content {
+    grid-template-columns: 1fr;
+  }
+
+  .who-left {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .who-content {
+    gap: 16px;
+  }
+
+  .who-photo {
+    height: 300px;
+  }
+
+  .eats-card {
+    padding: 40px 28px;
+  }
+
+  .contact-section {
+    padding: 60px 24px;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    padding: 20px 24px;
+  }
+
+  .menu-card {
+    padding: 28px;
+  }
+
+  .menu-cols {
+    grid-template-columns: 1fr;
+  }
+}
